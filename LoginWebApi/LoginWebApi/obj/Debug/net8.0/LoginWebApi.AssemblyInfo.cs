@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LoginWebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9d401cb28604cf8b12492432ff4cfeaa44efa6bf")]
 [assembly: System.Reflection.AssemblyProductAttribute("LoginWebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LoginWebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
